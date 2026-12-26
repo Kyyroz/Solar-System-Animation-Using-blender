@@ -1,81 +1,31 @@
-# 🌌 Solar System Animation – Blender
+# 🌌 Solar System Animation
 
-A 3D animated visualization of our Solar System, created using **Blender**. This project brings the Sun and planets to life through 3D modeling, animation, and visual storytelling.
+A 3D animation of our Solar System, created entirely using **Blender**.
 
-## 🎬 Preview
+This project was an exploration of 3D modeling, scene composition, and animation, bringing the Sun and its eight planets into a visual representation.
 
-<!-- Add your animation preview GIF or video link here -->
+## 🎬 Animation Preview
 
-![Solar System Animation](assets/solar-system-preview.gif)
+<!-- Add your animation preview GIF here -->
 
-## ✨ Features
+![Solar System Animation](preview.gif)
 
-- 3D visualization of the Solar System.
-- Sun and planetary bodies modeled in Blender.
-- Animated planetary orbits and rotations.
-- Space-inspired environment and visual effects.
-- Camera animation for a cinematic viewing experience.
+## 🛠️ Software Used
 
-## 🪐 Solar System
+- **Blender** – 3D modeling, scene creation, animation, and rendering.
 
-The animation features the Sun and its eight planets:
+## 🪐 About
 
-- Mercury
-- Venus
-- Earth
-- Mars
-- Jupiter
-- Saturn
-- Uranus
-- Neptune
+The animation features the Sun and the eight planets of our Solar System:
 
-## 🛠️ Built With
+Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.
 
-- **Blender** – 3D modeling, animation, lighting, and rendering.
-
-## 📂 Project Structure
-
-```text
-Solar-System-Animation/
-│
-├── assets/
-│   └── solar-system-preview.gif
-│
-├── renders/
-│   └── final-render.mp4
-│
-├── blender/
-│   └── solar-system.blend
-│
-└── README.md
-```
-
-*Note: The directory structure may vary depending on the files included in the repository.*
-
-## 🚀 Getting Started
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/solar-system-animation.git
-   ```
-
-2. Open the project folder.
-
-3. Open `solar-system.blend` using Blender.
-
-4. Play the animation in Blender's timeline or render it to view the final result.
-
-## 📌 Note
-
-This project is a creative 3D visualization of our Solar System. Planetary sizes, orbital distances, and orbital speeds may be adjusted for visual clarity and animation purposes rather than strict astronomical accuracy.
-
-## 👨‍💻 Author
+## 👨‍💻 Creator
 
 **Kriss Shrestha**
 
-- GitHub: [@Kyyroz](https://github.com/Kyyroz)
+[GitHub Profile](https://github.com/Kyyroz)
 
 ---
 
-⭐ If you find this project interesting, consider giving the repository a star!
+*Created with Blender. 🌌*
