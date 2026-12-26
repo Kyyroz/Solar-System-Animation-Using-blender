@@ -8,7 +8,7 @@ This project was an exploration of 3D modeling, scene composition, and animation
 
 <!-- Add your animation preview GIF here -->
 
-![Solar System Animation](preview.gif)
+![Solar System Animation](SolarSystem-ezgif.com-video-to-gif-converter.gif)
 
 ## 🛠️ Software Used
 
